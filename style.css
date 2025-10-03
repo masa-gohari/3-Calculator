@@ -1,10 +1,21 @@
 body {
-  font-family: "Tahoma", sans-serif;
-  background-color: #181717;
+  background: -webkit-linear-gradient(to right, #4e4376, #2b5876);
+  /* Chrome 10-25, Safari 5.1-6 */
+  background: linear-gradient(to right, #4e4376, #2b5876);
+  /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+  font-family: "Itim", cursive;
+  height: 100vh;
+}
+
+h1 {
+  color: #fff;
+  margin-top: 9%;
+}
+
+section {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
 }
 
 .calculator {
@@ -14,6 +25,7 @@ body {
   width: 300px;
   height: 340px;
   border: 2px solid #6d94c5;
+  background-color: #fff;
 }
 
 #display {
@@ -25,8 +37,7 @@ body {
   padding: 10px;
   border: 2px solid #6d94c5;
   border-radius: 8px;
-  background-color: #181717;
-  color: #FFF;
+  background-color: #F9F5F0;
 }
 
 .buttons {
